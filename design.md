@@ -84,6 +84,9 @@ A failed check stops the run with a clear message. Known row problems are handle
 **Sale matching:** to the written lot. If only a storage name is given, to the oldest stock of the same storage and variety. Otherwise to the oldest stock of the same variety.
 
 **Stemless:** compared with the market price plus 8%.
+**341:** compared with the Guntur "Byadgi" price where published, otherwise "Other".
+
+**Tallu:** compared with the Guntur minimum price.
 
 ## 7. Public market data
 
